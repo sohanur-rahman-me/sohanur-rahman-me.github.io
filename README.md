@@ -3,11 +3,14 @@
 Personal portfolio for **Sohanur Rahman**, final-year Mechanical Engineering student at Rajshahi University of Engineering & Technology (RUET), Bangladesh.
 
 ## Portfolio focus
-- Sustainable materials and natural-fibre composite research
+- Primary graduate research direction: metal additive manufacturing, particularly Laser Powder Bed Fusion (LPBF)
+- LPBF interests: process–structure–property relationships, melt-pool behaviour, in-situ monitoring, thermal modelling, and process optimization
+- Undergraduate experimental foundation: sustainable materials and natural-fibre composite research
 - Undergraduate thesis on bamboo–jute epoxy hybrid composites modified with nanoclay
 - Conference publication and engineering projects
 - Industrial attachment and power-plant exposure
 - CAD/CAE, experimental work, and manufacturing / production interests
+- Developing LPBF benchmark-part CAD learning project (not yet experimentally printed)
 - Professional development and contact links
 
 ## Website
